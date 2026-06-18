@@ -1,0 +1,11 @@
+{
+  "name": "Testair2",
+  "created": "2025-11-17T00:19:18.468644",
+  "labels": [
+    "AIR",
+    "AIR2"
+  ],
+  "num_samples": 2,
+  "train_accuracy": 1.0,
+  "val_accuracy": 0.5
+}

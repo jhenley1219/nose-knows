@@ -1,0 +1,23 @@
+# Local secrets / runtime config (copy config/settings.example.json -> config/settings.json)
+config/settings.json
+config/wifi_provisioned.txt
+
+# Tunnel artifacts
+tunnel.log
+tunnel-url.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+web/frontend/build/
+web/frontend/node_modules/
+
+# OS / editor
+.DS_Store
+.vscode/

@@ -1,0 +1,1 @@
+{"heater_profiles": [{"id": "heater_354", "timeBase": 140, "temperatureTimeVectors": [[320, 5], [100, 2], [100, 10], [100, 30], [200, 5], [200, 5], [200, 5], [320, 5], [320, 5], [320, 5]]}], "sensor_configurations": [{"sensorIndex": 0, "heaterProfile": "heater_354", "dutyCycleProfile": "duty_5_10"}]}

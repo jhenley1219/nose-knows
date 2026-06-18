@@ -1,0 +1,302 @@
+{
+  "configHeader": {
+    "dateCreated": "2021-07-11T15:48:20.816Z",
+    "appVersion": "1.5.4",
+    "boardType": "board_8",
+    "boardMode": "heater_profile_exploration",
+    "boardLayout": "grouped"
+  },
+  "configBody": {
+    "heaterProfiles": [
+      {
+        "id": "heater_354",
+        "timeBase": 140,
+        "temperatureTimeVectors": [
+          [
+            320,
+            5
+          ],
+          [
+            100,
+            2
+          ],
+          [
+            100,
+            10
+          ],
+          [
+            100,
+            30
+          ],
+          [
+            200,
+            5
+          ],
+          [
+            200,
+            5
+          ],
+          [
+            200,
+            5
+          ],
+          [
+            320,
+            5
+          ],
+          [
+            320,
+            5
+          ],
+          [
+            320,
+            5
+          ]
+        ]
+      }
+    ],
+    "dutyCycleProfiles": [
+      {
+        "id": "duty_5_10",
+        "numberScanningCycles": 5,
+        "numberSleepingCycles": 10
+      }
+    ],
+    "sensorConfigurations": [
+      {
+        "sensorIndex": 0,
+        "heaterProfile": "heater_354",
+        "dutyCycleProfile": "duty_5_10"
+      }
+    ]
+  },
+  "rawDataHeader": {
+    "counterPowerOnOff": 1,
+    "seedPowerOnOff": "sniffer_v1",
+    "counterFileLimit": 0,
+    "dateCreated": "1763327936",
+    "dateCreated_ISO": "2025-11-16T16:18:56.797252",
+    "firmwareVersion": "1.0.0",
+    "boardId": "RPi5_BME688",
+    "hashFunction": "HMAC-SHA256",
+    "hmacValue": ""
+  },
+  "rawDataBody": {
+    "dataColumns": [
+      {
+        "name": "Sensor Index",
+        "unit": "",
+        "format": "integer",
+        "key": "sensor_index"
+      },
+      {
+        "name": "Sensor ID",
+        "unit": "",
+        "format": "integer",
+        "key": "sensor_id"
+      },
+      {
+        "name": "Time Since PowerOn",
+        "unit": "Milliseconds",
+        "format": "integer",
+        "key": "timestamp_since_poweron"
+      },
+      {
+        "name": "Real time clock",
+        "unit": "Unix Timestamp: seconds since Jan 01 1970. (UTC); 0 = missing",
+        "format": "integer",
+        "key": "real_time_clock"
+      },
+      {
+        "name": "Temperature",
+        "unit": "DegreesClecius",
+        "format": "float",
+        "key": "temperature"
+      },
+      {
+        "name": "Pressure",
+        "unit": "Hectopascals",
+        "format": "float",
+        "key": "pressure"
+      },
+      {
+        "name": "Relative Humidity",
+        "unit": "Percent",
+        "format": "float",
+        "key": "relative_humidity"
+      },
+      {
+        "name": "Resistance Gassensor",
+        "unit": "Ohms",
+        "format": "float",
+        "key": "resistance_gassensor"
+      },
+      {
+        "name": "Heater Profile Step Index",
+        "unit": "",
+        "format": "integer",
+        "key": "heater_profile_step_index"
+      },
+      {
+        "name": "Scanning enabled",
+        "unit": "",
+        "format": "integer",
+        "key": "scanning_enabled"
+      },
+      {
+        "name": "Label Tag",
+        "unit": "",
+        "format": "integer",
+        "key": "label_tag"
+      },
+      {
+        "name": "Error Code",
+        "unit": "",
+        "format": "integer",
+        "key": "error_code"
+      }
+    ],
+    "dataBlock": [
+      [
+        0,
+        0,
+        1109,
+        1763327926,
+        24.3,
+        991.24,
+        22.316,
+        10392984.735303672,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2113,
+        1763327927,
+        24.69,
+        991.27,
+        22.308,
+        14894112.17128229,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3117,
+        1763327928,
+        25.19,
+        991.29,
+        22.162,
+        19656019.656019658,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4120,
+        1763327929,
+        25.63,
+        991.32,
+        21.94,
+        25331486.24579458,
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5124,
+        1763327930,
+        25.99,
+        991.33,
+        21.678,
+        30798845.043310877,
+        4,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6128,
+        1763327931,
+        26.28,
+        991.32,
+        21.418,
+        36802760.20701553,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7131,
+        1763327932,
+        26.52,
+        991.34,
+        21.178,
+        42909822.32651693,
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8136,
+        1763327933,
+        26.72,
+        991.31,
+        20.94,
+        50127276.2874486,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9139,
+        1763327934,
+        26.87,
+        991.32,
+        20.699,
+        57028291.37892627,
+        8,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10143,
+        1763327935,
+        27.0,
+        991.34,
+        20.52,
+        63856323.27263657,
+        9,
+        1,
+        0,
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Web server dependencies
+flask>=2.3.0
+flask-cors>=4.0.0
+twilio>=8.0.0
+
+# Audio playback
+pygame>=2.5.0

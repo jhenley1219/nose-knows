@@ -1,0 +1,64 @@
+{
+  "behaviors": [
+    {
+      "id": "base",
+      "name": "Base (Default)",
+      "audio": "",
+      "led": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "servo": 0,
+      "created": "2024-01-01T00:00:00"
+    },
+    {
+      "id": "b93e2899",
+      "name": "Allergens",
+      "audio": "sneeze.mp3",
+      "led": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "servo": 0,
+      "created": "2025-11-18T20:50:00.728154"
+    },
+    {
+      "id": "22737ee7",
+      "name": "Allergans1",
+      "audio": "sneeze.mp3",
+      "led": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "servo": 0,
+      "created": "2025-11-18T20:55:22.615686"
+    },
+    {
+      "id": "6120abb9",
+      "name": "red",
+      "audio": "",
+      "led": {
+        "r": 1,
+        "g": 0,
+        "b": 0
+      },
+      "servo": 0,
+      "created": "2025-11-18T20:56:24.304667"
+    },
+    {
+      "id": "e7c073ad",
+      "name": "green and move",
+      "audio": "",
+      "led": {
+        "r": 0,
+        "g": 1,
+        "b": 0
+      },
+      "servo": 50,
+      "created": "2025-11-18T20:57:35.481249"
+    }
+  ]
+}

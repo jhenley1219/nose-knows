@@ -1,0 +1,20 @@
+{
+  "contacts": [],
+  "email_config": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "",
+    "sender_password": "",
+    "enabled": false
+  },
+  "notification_triggers": {
+    "on_prediction": true,
+    "on_startup": false
+  },
+  "twilio_config": {
+    "account_sid": "",
+    "auth_token": "",
+    "from_number": "",
+    "enabled": false
+  }
+}
